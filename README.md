@@ -28,7 +28,7 @@ Lastly, Qini (uplift) curves were plotted to visualize the cumulative gain in tr
 
 The T-learner achieved a significantly lower median PEHE than the baseline (1.10 vs. 2.52; Wilcoxon signed-rank test, p < .001).
 
-![PEHE per Replication, Histograms Demonstrate a Skewed Distribution](images/figure1_pehe.png)
+![PEHE per Replication, Histograms Demonstrate a Skewed Distribution](figure1_pehe.png)
 
 *Figure 1.* PEHE per Replication, Histograms Demonstrate a Skewed Distribution
 
@@ -36,7 +36,7 @@ The BLP heterogeneity coefficient was significant and close to 1 (β₂ = 1.047,
 
 On the uplift curve, the T-learner's area was 383.0, compared to 441.7 for a perfect ranking, so it captured about 87% of the best possible gain. The perfect curve treats participants in order of their true effects, the best possible order, so any model that makes even small ranking errors will fall slightly below it. The T-learner's curve stayed close to the perfect curve at every point and well above random treatment, which predicted a linear growth.
 
-![Qini (Uplift) Curves](images/figure2_qini.png)
+![Qini (Uplift) Curves](figure2_qini.png)
 
 *Figure 2.* Qini (Uplift) Curves
 
