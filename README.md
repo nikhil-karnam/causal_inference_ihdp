@@ -34,7 +34,7 @@ The T-learner achieved a significantly lower median PEHE than the baseline (1.10
 
 The BLP heterogeneity coefficient was significant and close to 1 (β₂ = 1.047, p < .001), indicating that the variation in the estimated treatment effects matched that of the true treatment effects.
 
-On the uplift curve, the T-learner's area was 383.0, compared to 441.7 for a perfect ranking, so it captured about 87% of the best possible gain. The perfect curve treats participants in order of their true effects, the best possible order, so any model that makes even small ranking errors will fall slightly below it. The T-learner's curve stayed close to the perfect curve at every point and well above random treatment, which predicted a linear growth.
+On the uplift curve, the T-learner's area was 383.0, compared to 441.7 for a perfect ranking, so it captured about 87% of the best possible gain. The perfect curve treats participants in order of their true effects, the best possible order, so any model that makes even small ranking errors will fall slightly below it. The T-learner's curve stayed close to the perfect curve at every point and well above random treatment, which predicted a linear growth because it assigns the same average treatment effect to everyone.
 
 ![Qini (Uplift) Curves](figure2_qini.png)
 
